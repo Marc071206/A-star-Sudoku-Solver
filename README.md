@@ -4,6 +4,10 @@ A Python program that solves 9x9 Sudoku puzzles using the A* search algorithm.
 
 Group assignment
 
+## My Contribution
+
+Group project. I implemented the A* search algorithm: the priority-queue search loop, the heuristic function and MRV-based cell expansion.
+
 ## Features
 
 - A* search with a priority queue (`heapq`)
